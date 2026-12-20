@@ -25,7 +25,7 @@ Compatible with Odoo 18. Preserves the feature set of the original Odoo 17 imple
     'license': 'OPL-1',
     'category': 'Security',
     'version': '18.0.1.1.0',
-    'price': '150.0',
+    'price': '0.0',
     'currency': 'USD',
     'depends': ['base', 'web', 'mail'],
     'images': [
